@@ -117,7 +117,7 @@ public partial class MainWindow : Window
                     {
                         quality = (int)QualitySlider.Value;
                     });
-                    image.Quality = quality;
+                    image.Quality = (uint)quality;
 
                     // 调整大小（如果需要）
                     bool resize = false;
@@ -417,7 +417,7 @@ public partial class MainWindow : Window
                                 using (var image = new MagickImage(file))
                                 {
                                     // 设置质量
-                                    image.Quality = quality;
+                                    image.Quality = (uint)quality;
 
                                     // 调整大小
                                     if (resize && (width > 0 || height > 0))
